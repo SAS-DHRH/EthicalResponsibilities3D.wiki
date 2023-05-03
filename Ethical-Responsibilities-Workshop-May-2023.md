@@ -21,6 +21,6 @@ Topics to be explored and discussed include:
 *    Accessibility and disability accommodation in disseminating or printing 3D models; 
 *    Digital sustainability, appropriateness of FAIR and CARE principles, and long-term preservation of 3D objects.
 
-Convenors and moderators: Saima Akhtar (Barnard College), Rafie Cecilia (UCL), Abira Hussein (Nomad Project), Dipali Mathur (Queens University Belfast), Jelena Porsanger (RiddoDuottarMuseat), Chao Tayiana Maina (African Digital Heritage Foundation).
+Convenors and moderators: Saima Akhtar (Barnard College), Rafie Cecilia (UCL), Abira Hussein (Nomad Project), Dipali Mathur (Ulster University, Belfast), Jelena Porsanger (RiddoDuottarMuseat), Chao Tayiana Maina (African Digital Heritage Foundation).
 
 Organised by Gabriel Bodard (University of London), Paula Granados García (Endangered Material Knowledge Programme, British Museum), and Andrea Wallace (University of Exeter).
