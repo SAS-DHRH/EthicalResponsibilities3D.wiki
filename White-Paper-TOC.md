@@ -1,6 +1,6 @@
 ## Table of Contents
 
-#### Topics and chapters:
+### Topics and chapters:
 
 * Accessibility, disability and sensory impairment
 * Environmental and climate impact
@@ -8,7 +8,7 @@
 * Intellectual property and restitution
 * Sustainability, preservation, FAIR and CARE principals
 
-#### Other resources
+### Other resources
 
 * …
 
