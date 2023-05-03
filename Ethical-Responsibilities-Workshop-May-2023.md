@@ -4,6 +4,8 @@ Senate House, London: 9–10 May, 2023
 
 Digital Humanities Research Hub, School of Advanced Study, University of London
 
+[Free to attend, but booking required](https://www.sas.ac.uk/events/ethical-responsibilities-and-3d-practices-cultural-heritage).
+
 A workshop on the ethical use of 3D technologies in cultural heritage digitisation and research. 
 
 The goal of this workshop is to collect, aggregate and synthesise existing work on ethical issues around 3D methods, and discuss with professionals and experts other issues that should be covered. The core output will be a dynamic white paper, to make available guidance and references to future researchers and practitioners. All participants will be invited (with no obligation) to join us in drafting and co-authoring this documentation after the event. 
