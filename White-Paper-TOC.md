@@ -2,11 +2,12 @@
 
 ### Topics and chapters:
 
-* Accessibility, disability and sensory impairment
-* Environmental and climate impact
-* Indigenous heritage and data sovereignty
-* Intellectual property and restitution
-* Sustainability, preservation, FAIR and CARE principals
+1. Accessibility: access to institutions and objects
+1. Accessibility: access to digital
+1. Indigenous knowledge, heritage and data 
+1. Intellectual property
+1. Data ownership and sustainability
+1. Environmental impact
 
 ### Other resources
 
