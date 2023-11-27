@@ -2,12 +2,10 @@
 
 ### Topics and chapters:
 
-1. Accessibility: access to institutions and objects
-1. Accessibility: access to digital
-1. Indigenous knowledge, heritage and data 
-1. Intellectual property
-1. Data ownership and sustainability
-1. Environmental impact
+1. Indigenous Knowledge, Heritage and Data
+2. IP and Equitable Access
+3. Disability Accessibility
+4. Environmental impact and sustainability
 
 ### Other resources
 
