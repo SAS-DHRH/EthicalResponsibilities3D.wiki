@@ -3,19 +3,17 @@ A White Paper
 
 ### Topics and chapters:
 
-1. Indigenous Knowledge, Heritage and Data
+1. Indigenous/Community Knowledge(s), Heritage and Data
 2. IP and Equitable Access
 3. Disability Accessibility
 4. Environmental impact and sustainability
 
-### Authors
+### Editors
 * Gabriel Bodard
 * Paula Granados García
 * Dipali Mathur
 * Tala Rahal
 * Andrea Wallace
 
-### Other resources
-
+### Contirbuting authors
 * …
-
