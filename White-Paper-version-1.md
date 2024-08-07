@@ -1,4 +1,4 @@
-## Ethical Respsibilities and 3D Methods in Cultural Heritage
+## Ethical Responsibilities and 3D Methods in Cultural Heritage
 A White Paper
 
 ### Topics and chapters:
