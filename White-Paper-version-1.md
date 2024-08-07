@@ -15,5 +15,10 @@ A White Paper
 * Tala Rahal
 * Andrea Wallace
 
-### Contirbuting authors
-* …
+### Contributing authors
+* Saima Akhtar
+* Rafie Cecilia
+* Abira Hussein
+* Elena Isayev
+* Paula Rauhala
+* Chao Tayiana Maina
